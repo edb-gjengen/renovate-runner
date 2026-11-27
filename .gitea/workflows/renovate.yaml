@@ -21,7 +21,7 @@ concurrency:
 jobs:
   renovate:
     runs-on: ubuntu-latest
-    container: ghcr.io/renovatebot/renovate:44
+    container: ghcr.io/renovatebot/renovate:45
     steps:
       - name: Run Renovate
         env:
